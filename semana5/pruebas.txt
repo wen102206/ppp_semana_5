@@ -1,0 +1,11 @@
+http://localhost:3000
+
+→ Al ingresar a esta ruta desde un navegador, el servidor nos responde con un mensaje de confirmación: "El servidor está activo".
+
+http://localhost:3000/saludo
+
+→ En esta ruta, la API nos devuelve un mensaje que se muestra en la página diciendo: "Hola, comunidad".
+
+http://localhost:3000/mensaje/wendy
+
+→ En esta ruta surge algo curioso: nos devuelve una especie de mensaje personalizado en función del valor que se pase como parámetro de ruta, que corresponde al último valor de la URL. En este ejemplo, aparecerá el mensaje: "Hola, Wendy".

@@ -1,0 +1,7 @@
+POST http://localhost:3000/reporte
+
+que hace ? 
+Esta ruta crea un endpoint de tipo POST llamado /reporte. Su función es recibir información enviada por el cliente a través del cuerpo de la solicitud (body). En este caso, recibe un mensaje almacenado en la variable mensaje, Una vez la api recibe el mensaje, el servidor responde con un objeto JSON que confirma la recepción del reporte y devuelve el mismo mensaje enviado por el usuario.
+
+como podria servir ? 
+Esta ruta podría servir para que los usuarios de la aplicación puedan crear reportes que otros usuarios puedan consultar posteriormente. Por ejemplo, si cada uno de los reportes se almacena en una base de datos, podrían obtenerse a través de un nuevo endpoint GET, permitiendo consultar los últimos 10 reportes o los más urgentes, manteniendo a la comunidad informada en todo momento.
